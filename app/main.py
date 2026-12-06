@@ -1,3 +1,7 @@
+import os
+import aio_pika
+from dotenv import load_dotenv
+
 from fastapi import FastAPI
 from pydantic import BaseModel
 app = FastAPI(title="RabbitMQ Lab 7")
